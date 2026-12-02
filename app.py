@@ -1,4 +1,3 @@
-#final code 
 
 import streamlit as st
 import torch
@@ -57,7 +56,7 @@ z-index:-1;
 /* TITLE */
 
 .title{
-font-size:140px;
+font-size:160px;
 font-weight:900;
 text-align:center;
 margin-top:30px;
